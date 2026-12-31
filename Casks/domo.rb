@@ -1,9 +1,9 @@
 cask "domo" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.6"
-  sha256 arm:   "15fe8338a5d3f5944207b943e1f4c24363ccf8056010fcf2d2645c51fb9865b9",
-         intel: "344e6f20a5cb663de29fa8a5fe0cc20f00dc0c273326a60d589d1f8b1b6e0ab9"
+  version "2.7"
+  sha256 arm:   "a57984c9036dbfcacf3e9cddc3b0bc0dcac6b5e86db4ed0b03e0df3ee0407020",
+         intel: "78ddf49abbcb1f8bfa7da8833e82e6fbbe250621e4635a22cc34955be1660415"
 
   url "https://github.com/Genxster1998/D0M0/releases/download/v#{version}/Domo-#{version}-#{arch}.dmg"
   name "Domo"
@@ -29,6 +29,7 @@ cask "domo" do
     "~/Library/Application Support/Domo/Dock",
     "~/Library/Application Support/Domo/hotspots.sealed",
     "~/Library/Application Support/Domo/identity.sealed",
+    "~/Library/Application Support/Domo/Unlock",
     "~/Library/Caches/com.genx.domo",
     "~/Library/Caches/com.genx.domo.Update",
     "~/Library/Caches/DomoIncoming",
@@ -43,7 +44,7 @@ cask "domo" do
     Apple hasn't checked Domo. If macOS blocks it the first time, allow it in
       System Settings > Privacy & Security
 
-    The phone's screen and apps need adb, or Shizuku on the phone:
+    The phone's screen and apps need Shizuku on the phone. Without it, adb:
       brew install --cask android-platform-tools
   EOS
 end
