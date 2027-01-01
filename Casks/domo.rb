@@ -1,9 +1,9 @@
 cask "domo" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.7"
-  sha256 arm:   "a57984c9036dbfcacf3e9cddc3b0bc0dcac6b5e86db4ed0b03e0df3ee0407020",
-         intel: "78ddf49abbcb1f8bfa7da8833e82e6fbbe250621e4635a22cc34955be1660415"
+  version "2.8"
+  sha256 arm:   "bd1879e621043ee03d9051dd50c85b5d18ace03ba6751be530435a8e5b71303b",
+         intel: "61bb549bcfb62727b28bb0eacd0fecba630150ea4e20a59fcdc935d3497fb32d"
 
   url "https://github.com/Genxster1998/D0M0/releases/download/v#{version}/Domo-#{version}-#{arch}.dmg"
   name "Domo"
